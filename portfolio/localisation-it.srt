@@ -1,0 +1,17 @@
+1
+00:00:00,000 --> 00:00:04,000
+Prima di inviare un aggiornamento
+generato dall’IA,
+
+2
+00:00:04,000 --> 00:00:08,000
+verifica ogni scadenza e impegno
+rispetto alle indicazioni originali.
+
+3
+00:00:08,000 --> 00:00:12,000
+Se una data non è stata confermata,
+
+4
+00:00:12,000 --> 00:00:16,000
+eliminala o segnalala come provvisoria.
