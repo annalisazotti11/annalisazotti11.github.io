@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:04,000
+Before sending an AI-generated update,
+
+2
+00:00:04,000 --> 00:00:08,000
+check each deadline and commitment
+against the original brief.
+
+3
+00:00:08,000 --> 00:00:12,000
+If a date has not been confirmed,
+
+4
+00:00:12,000 --> 00:00:16,000
+remove it or mark it as tentative.
